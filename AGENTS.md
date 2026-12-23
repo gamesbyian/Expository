@@ -56,3 +56,15 @@ For **every `android-transfer/` native Android implementation, review, test, reg
 ## Portable development Skills (advisory)
 
 For substantial research, planning, specification, cross-project engineering decisions or documentation reconciliation, choose one task-matched procedure from [local Skills architecture](skills/CAPABILITY-ARCHITECTURE.md), following only consequential dependencies. The pinned complete package lives under `skills/` ([source revision](skills/VENDOR-SOURCE.md)); [Operational Documentation Integrity](skills/references/operational-documentation-integrity.md) covers updates to plans, specs, onboarding, queues and handoffs. For native Android tasks, continue to use the existing [Android Evidence-First Skill](.agents/skills/android-evidence-first/SKILL.md) as instructed above. Project AGENTS.md, owner decisions, code, security/CI policies, actual evidence and established specialist workflows remain authoritative. Never load all Skills or create additional process for a routine fix.
+
+## Agent model attribution
+
+For cross-project effectiveness comparisons, include a short footer in every agent-authored PR and issue, and in substantive PR/issue comments, reviews and existing handoffs:
+
+- `Development model: <provider and exact model/version as exposed by the runtime>`
+- `Agent session: <non-sensitive session identifier, if available>`
+- `Contributors: <known other models and their material roles, if applicable>`
+
+Use the actual runtime identifier, including the exact snapshot/version when exposed; otherwise state the known model and that the version is unavailable, or `unknown`. Never infer a model from writing style, agent name or a predecessor's identity. Preserve earlier attribution when taking over a PR and credit implementation, review, repair or integration separately. For authorized direct commits without a PR, use the same model attribution in the commit message. Never publish private session URLs, tokens or sensitive identifiers.
+
+Apply prospectively in ordinary records; no historical backfill, new reports, telemetry, CI checks or merge gates. Usage and elapsed time are separate observations: record only actual available measurements with their scope in an existing session handoff, or leave them to the owner. Do not infer progress or cost from PR counts alone.
